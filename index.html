@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09070b"><title>BLACK RUSSIA — Калькулятор покупок</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="backdrop"></div><div class="vignette"></div>
+<header class="topbar">
+ <a class="brand" href="#"><span class="lion">♛</span><span><b>BLACK <i>RUSSIA</i></b><small>КАЛЬКУЛЯТОР ПОКУПОК</small></span></a>
+ <nav><a class="active" href="#home">⌂ <span>Главная</span></a><a href="#stats">▥ <span>Статистика</span></a><a href="#about">ⓘ <span>О проекте</span></a></nav>
+</header>
+<main id="home">
+ <section class="workspace">
+  <section class="panel form-panel">
+   <div class="panel-title"><span class="red-icon">🛒</span><h2>Добавить покупку</h2></div>
+   <form id="purchase-form">
+    <label for="car">🚘 &nbsp; Название машины</label><input id="car" required placeholder="Например, BMW M5 F90">
+    <label for="skin">👕 &nbsp; Название скина</label><input id="skin" placeholder="Например, Black">
+    <label for="price">₽ &nbsp; Стоимость машины</label><input id="price" type="number" min="1" step="1" required placeholder="35 000 000">
+    <label for="budget">💰 &nbsp; Твой бюджет</label><input id="budget" type="number" min="0" step="1" placeholder="100 000 000">
+    <button class="calculate" type="submit">▦ &nbsp; Рассчитать и добавить</button>
+   </form>
+   <p class="hint">Бюджет можно менять в любой момент — расчёт обновится автоматически.</p>
+  </section>
+  <section class="panel result-panel" id="stats">
+   <div class="panel-title"><span class="red-icon">▣</span><h2>Результат</h2></div>
+   <div class="result-numbers"><div><small>ТВОЙ БЮДЖЕТ</small><strong id="total-budget">0 ₽</strong></div><div class="remaining-box"><small>ОСТАЛОСЬ</small><strong id="remaining">0 ₽</strong></div></div>
+   <div class="progress"><div id="progress-fill"></div></div><div class="spent-label">Потрачено: <b id="percent">0%</b></div>
+   <div class="result-car"><div class="car-visual">🏎️</div><div><h3 id="last-car">Пока нет покупок</h3><p>Скин: <b id="last-skin">—</b></p><strong id="last-price">0 ₽</strong></div></div>
+   <div class="summary"><div><small>ПОКУПОК</small><b id="count">0</b></div><div><small>СВОБОДНО</small><b id="free-percent">100%</b></div></div>
+  </section>
+ </section>
+ <section class="panel history-panel">
+  <div class="history-heading"><div class="panel-title"><span class="red-icon">◷</span><h2>История покупок</h2></div><button id="clear" class="clear">♜ &nbsp; Очистить историю</button></div>
+  <div class="table-head"><span>МАШИНА</span><span>СКИН</span><span>ЦЕНА</span><span>ОСТАТОК</span><span>РАСХОД</span><span></span></div>
+  <div id="history"><div class="empty"><span>🚘</span>Здесь появятся твои покупки</div></div>
+ </section>
+ <footer id="about"><b>BLACK RUSSIA</b><span>НЕОФИЦИАЛЬНЫЙ ФАН-КАЛЬКУЛЯТОР · ДАННЫЕ СОХРАНЯЮТСЯ НА ТВОЁМ УСТРОЙСТВЕ</span></footer>
+</main><script src="js/app.js"></script></body></html>
